@@ -19,9 +19,9 @@ keywords:
   - stateless
   - gitops
   - portfolio
-home: https://github.com/slashispy/helm-chart-generic-app
+home: https://github.com/x-factor-machine/helm-chart-generic-app
 sources:
-  - https://github.com/slashispy/helm-chart-generic-app
+  - https://github.com/x-factor-machine/helm-chart-generic-app
 maintainers:
   - name: Andrés Planas
     url: https://github.com/slashispy

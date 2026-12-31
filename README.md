@@ -6,22 +6,22 @@ _stateless_ en Kubernetes, con dependencias opcionales. Es el núcleo del patró
 
 > El chart **no conoce ninguna aplicación concreta**. Solo expone un contrato de
 > `values`. La configuración específica de cada app (p. ej. `quicktask`) vive en el
-> repo [`gitops-app-values`](https://github.com/slashispy/gitops-app-values), y las
+> repo [`gitops-app-values`](https://github.com/x-factor-machine/gitops-app-values), y las
 > `Application`/`ApplicationSet` de Argo CD en
-> [`gitops-argocd-apps`](https://github.com/slashispy/gitops-argocd-apps).
+> [`gitops-argocd-apps`](https://github.com/x-factor-machine/gitops-argocd-apps).
 
 ## Parte del circuito QuickTask GitOps
 
 | Repo | Rol |
 |---|---|
-| [`quicktask`](https://github.com/slashispy/quicktask) | Aplicación: API Go + MongoDB, valida JWT, `/health` y `/ready`. |
-| [`quicktask-auth`](https://github.com/slashispy/quicktask-auth) | Emisor de JWT (Quarkus, client credentials, RS256). |
+| [`quicktask`](https://github.com/x-factor-machine/quicktask) | Aplicación: API Go + MongoDB, valida JWT, `/health` y `/ready`. |
+| [`quicktask-auth`](https://github.com/x-factor-machine/quicktask-auth) | Emisor de JWT (Quarkus, client credentials, RS256). |
 | **`helm-chart-generic-app`** (este repo) | Helm chart genérico y reutilizable (**cómo** se despliega). |
-| [`gitops-app-values`](https://github.com/slashispy/gitops-app-values) | Values por aplicación (**qué** se despliega). |
-| [`gitops-argocd-apps`](https://github.com/slashispy/gitops-argocd-apps) | App of Apps + ApplicationSet de Argo CD (**quién** reconcilia). |
-| [`kind-gitops-utility-belt`](https://github.com/slashispy/kind-gitops-utility-belt) | Bootstrap del cluster KIND, tutorial y sitio del proyecto. |
+| [`gitops-app-values`](https://github.com/x-factor-machine/gitops-app-values) | Values por aplicación (**qué** se despliega). |
+| [`gitops-argocd-apps`](https://github.com/x-factor-machine/gitops-argocd-apps) | App of Apps + ApplicationSet de Argo CD (**quién** reconcilia). |
+| [`kind-gitops-utility-belt`](https://github.com/x-factor-machine/kind-gitops-utility-belt) | Bootstrap del cluster KIND, tutorial y sitio del proyecto. |
 
-📖 [Tutorial paso a paso](https://slashispy.github.io/kind-gitops-utility-belt/tutorial) · 🌐 [Sitio del proyecto](https://slashispy.github.io/kind-gitops-utility-belt/)
+📖 [Tutorial paso a paso](https://x-factor-machine.github.io/kind-gitops-utility-belt/tutorial) · 🌐 [Sitio del proyecto](https://x-factor-machine.github.io/kind-gitops-utility-belt/)
 
 ## Qué despliega
 
@@ -92,7 +92,7 @@ helm install quicktask . \
 
 > En el circuito real **no se instala a mano**: Argo CD renderiza este chart con los
 > values de `gitops-app-values`. Ver el repo
-> [`kind-gitops-utility-belt`](https://github.com/slashispy/kind-gitops-utility-belt)
+> [`kind-gitops-utility-belt`](https://github.com/x-factor-machine/kind-gitops-utility-belt)
 > para levantar todo el circuito.
 
 ## Decisiones de diseño

@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: helm-chart-generic-app
+  title: Generic app Helm chart
+  description: Reusable Helm chart for stateless apps, with optional MongoDB
+  tags: [helm, kubernetes]
+  annotations:
+    github.com/project-slug: x-factor-machine/helm-chart-generic-app
+spec:
+  type: library
+  lifecycle: experimental
+  owner: user:default/slashispy
+  system: quicktask-gitops
